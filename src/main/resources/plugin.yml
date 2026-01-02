@@ -1,0 +1,14 @@
+name: Asentials
+version: '1.0-SNAPSHOT'
+main: io.github.AzmiiD.asentials.Asentials
+api-version: '1.21'
+authors: [ Azmii_ ]
+description: Essentilas Fitur Fork
+
+commands:
+  feed:
+    description: Mengisi Hunger Bar
+    usage: /feed
+  heal:
+    descriptions: Mengisi Heal Bar
+    usage: /heal
